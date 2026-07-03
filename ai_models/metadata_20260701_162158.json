@@ -1,0 +1,43 @@
+{
+  "timestamp": "20260701_162158",
+  "feature_names": [
+    "pm10",
+    "pm2_5",
+    "carbon_monoxide",
+    "nitrogen_dioxide",
+    "sulphur_dioxide",
+    "ozone",
+    "dust",
+    "uv_index",
+    "aerosol_optical_depth",
+    "month",
+    "day",
+    "day_of_week",
+    "is_weekend",
+    "day_of_year",
+    "aqi_lag_1",
+    "aqi_lag_2",
+    "aqi_lag_3",
+    "aqi_rolling_7",
+    "aqi_rolling_30"
+  ],
+  "model_names": [
+    "linear_regression",
+    "random_forest_regressor",
+    "random_forest_classifier"
+  ],
+  "model_files": {
+    "linear_regression": "linear_regression_20260701_162158.pkl",
+    "random_forest_regressor": "random_forest_regressor_20260701_162158.pkl",
+    "random_forest_classifier": "random_forest_classifier_20260701_162158.pkl"
+  },
+  "scaler_file": "scaler_20260701_162158.pkl",
+  "encoder_file": "label_encoder_20260701_162158.pkl",
+  "classes": [
+    "Good",
+    "Moderate",
+    "Unhealthy",
+    "Unhealthy for Sensitive",
+    "Very Unhealthy"
+  ]
+}
